@@ -11,7 +11,6 @@
   
   <img src="https://komarev.com/ghpvc/?username=mskian&style=for-the-badge&color=22c55e" />
   
-  <img src="https://img.shields.io/github/stars/mskian?style=for-the-badge&color=f59e0b" />
 </p>
 
 ---
@@ -20,10 +19,37 @@
 
 - 👨‍💻 Also known as **Santhosh Veer**, **Sandy**, **Msk**, **Mskian**, and **Mrsan**
 - 🌐 Building modern and lightweight web applications
-- ✍️ Writing Tamil Kavithai, Quotes & Creative Content
-- ⚡ Passionate about FOSS, Linux & Open Source
+- ✍️ Writing Tamil Kavithai, Tamil Quotes & Tech and Coding related Content
+- ⚡ Passionate about FOSS, Linux, IoT & Open Source
 - 🚴 Cyclist & 🏃 Runner
-- 🎨 Love clean UI, performance optimization & modern DX
+- 🎨 Love clean UI, performance optimization & modern UX
+
+## 📺 YouTube Channel
+
+[![YouTube Channel](https://img.shields.io/badge/YouTube-Santhosh%20Kumar-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)](https://youtube.com/@santhoshveer)
+
+### 🚀 About My Channel
+
+Welcome to **Santhosh Kumar**! 🎉
+
+On this channel, I share content about:
+
+* 💻 Programming & Development
+* 🌐 Web Development Projects
+* 🤖 AI & Automation
+* 📱 Modern Apps & Tools
+* ⚡ Tech Experiments
+* 🔧 Open Source Projects
+* 🎨 UI/UX & Creative Builds
+
+---
+
+I love building useful projects, exploring new technologies, and sharing practical solutions with the developer community.
+
+⭐ Subscribe and join the journey:
+
+👉 https://youtube.com/@santhoshveer
+
 
 ---
 
@@ -79,6 +105,14 @@
 # 💭 Quote
 
 > Build simple. Build fast. Build useful.
+
+---
+
+[![YouTube](https://img.shields.io/badge/YouTube-Santhosh%20Kumar-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@santhoshveer)
+
+💻 Programming • 🌐 Web Development • 🤖 AI • ⚡ Automation • 🔧 Open Source
+
+📺 Subscribe: https://youtube.com/@santhoshveer
 
 ---
 
