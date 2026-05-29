@@ -1,4 +1,6 @@
-# Hi 👋 I'm Santhosh Kumar
+# Hi 👋 I'm Santhosh Kumar (mskian)
+
+Blogger, Developer, FOSS Enthusiast, Tamil Kavithai Writer, Runner, Cyclist, and YouTuber.  
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=FOSS+Enthusiast;Frontend+%26+Web+Apps+Developer;Tamil+Kavithai+Writer;Cyclist+%F0%9F%9A%B4+%26+Runner+%F0%9F%8F%83;Vue+%7C+React+%7C+Astro+%7C+Node.js" alt="Typing SVG" />
