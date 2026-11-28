@@ -28,7 +28,7 @@ Android & Web Developer, Blogger, FOSS Enthusiast, Tamil Kavithai Writer, Runner
 - ⚡ Building edge APIs with **Cloudflare Workers** and automating workflows with **n8n**
 - 🌐 Building modern, lightweight web applications and **Python** services
 - ✍️ Writing **Tamil Kavithai**, **Tamil Quotes** & Tech/Coding content
-- 🛡️ Passionate about FOSS, Linux, Self-Hosting & Open Source
+- 🛡️ Passionate about FOSS, Linux, Self-Hosting, IoT & Open Source
 - 🚴 Cyclist & 🏃 Runner
 - 🎨 Focused on clean UI, compact APKs & performance optimization
 
@@ -126,6 +126,7 @@ On this channel, I share content about:
 <p>
   <img src="https://img.shields.io/badge/Linux-fcc624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Ubuntu-e95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/IoT-001F3F?style=for-the-badge&logo=LabEx&logoColor=white" />
 </p>
 
 ---
