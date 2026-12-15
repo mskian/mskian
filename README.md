@@ -23,7 +23,7 @@ Android & Web Developer, Blogger, FOSS Enthusiast, Tamil Kavithai Writer, Runner
 
 # 🚀 About Me
 
-- 👨‍💻 Also known as **Santhosh Veer**, **Sandy**, **Msk**, **Mskian**, and **Mrsan**
+- 👨‍💻 Also known as **Santhosh Veer**, **Santhoshkumar**, **Santhosh Kumar**, **Sandy**, **Msk**, **Mskian**, and **Mrsan**
 - 📱 Building offline-first, ad-free, privacy-focused **Android apps** with **Kotlin & Jetpack Compose**
 - ⚡ Building edge APIs with **Cloudflare Workers** and automating workflows with **n8n**
 - 🌐 Building modern, lightweight web applications and **Python** services
