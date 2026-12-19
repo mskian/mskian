@@ -42,7 +42,7 @@ Android & Web Developer, Blogger, FOSS Enthusiast, Tamil Kavithai Writer, Runner
 
 - **StepsLife** — Offline-first daily step tracker powered by Health Connect with Material Expressive UI, hourly charts & encrypted local storage
 - **Kavithai Images** — Tamil Kavithai image collection with fast local caching and Material Expressive UI
-
+- 
 👉 View all Play Store releases: https://play.google.com/store/apps/developer?id=M+Santhoshkumar
 
 ### 📦 Full App List (Open Source & APKs)
@@ -51,7 +51,17 @@ Android & Web Developer, Blogger, FOSS Enthusiast, Tamil Kavithai Writer, Runner
 
 Explore my complete collection of lightweight, ad-free Android apps (including **StepsLife**, **NotesVib**, **FitNotes**, **Watchlist**, **OpenWrt**, **n8nwc**, **NewGoals**, **SanHRFit**, and more):
 
-👉 https://github.com/mskian/vibe-coded-apps
+👉 https://github.com/mskian/vibe-coded-apps  
+
+### 📦 Recent Work
+
+- **Milescape | Create Your Cycling, Running and Walking Year in Review : <https://milescape.mskian.com/>**
+- A lightweight, privacy-first Android APK analyzer: **<https://mskian.github.io/sanapk/>**
+- A browser-only, Cowsay-inspired poster and ASCII art generator - **<https://mskian.github.io/moosay/>**
+- A browser-only Tamil kavithai image studio derived from MooSay's TypeScript edition - **<https://mskian.github.io/kavithai-studio/>**
+- GotNtfy is a simple, private Android app for receiving push notifications from your own ntfy or Gotify server - **<https://github.com/mskian/gotntfy>**
+- A minimal, privacy-first Android app for triggering HTTPS GET webhook URLs with one tap - **<https://github.com/mskian/taptrigger>**
+- An offline, privacy-first Android notes and reminder companion built for the Google Fitbit Air - **<https://github.com/mskian/fitnotes>**  
 
 ---
 
