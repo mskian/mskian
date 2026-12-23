@@ -1,6 +1,6 @@
 # Hi 👋 I'm Santhosh Kumar (mskian)
 
-Android & Web Developer, Blogger, FOSS Enthusiast, Tamil Kavithai Writer, Runner, Cyclist, and YouTuber.
+Web and Android Developer, Blogger, FOSS Enthusiast, Tamil Kavithai Writer, Runner, Cyclist, and YouTuber.
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Android+Developer;Cloudflare+Workers+%26+n8n+Automation;FOSS+%26+Self-Hosting+Enthusiast;Tamil+Kavithai+Writer;Cyclist+%F0%9F%9A%B4+%26+Runner+%F0%9F%8F%83;Vue+%7C+React+%7C+Astro+%7C+Python+%7C+Node.js" alt="Typing SVG" />
@@ -24,6 +24,8 @@ Android & Web Developer, Blogger, FOSS Enthusiast, Tamil Kavithai Writer, Runner
 # 🚀 About Me
 
 - 👨‍💻 Also known as **Santhosh Veer**, **Santhoshkumar**, **Santhosh Kumar**, **Sandy**, **Msk**, **Mskian**, and **Mrsan**
+- 🎥 Found me on Youtube as **Santhosh Kumar** - **<https://www.youtube.com/@santhoshveer>**
+- 📝 Founder and Developer of **Tamil SMS Blog and Kavithai Site**
 - 📱 Building offline-first, ad-free, privacy-focused **Android apps** with **Kotlin & Jetpack Compose**
 - ⚡ Building edge APIs with **Cloudflare Workers** and automating workflows with **n8n**
 - 🌐 Building modern, lightweight web applications and **Python** services
@@ -49,11 +51,11 @@ Android & Web Developer, Blogger, FOSS Enthusiast, Tamil Kavithai Writer, Runner
 
 [![vibe-coded-apps](https://img.shields.io/badge/GitHub-vibe--coded--apps-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mskian/vibe-coded-apps)
 
-Explore my complete collection of lightweight, ad-free Android apps (including **StepsLife**, **NotesVib**, **FitNotes**, **Watchlist**, **OpenWrt**, **n8nwc**, **NewGoals**, **SanHRFit**, and more):
+Explore my complete collection of lightweight, ad-free Android apps (including **StepsLife**, **NotesVib**, **FitNotes**, **Watchlist**, **OpenWrt**, **TapTrigger**, **NewGoals**, **SanHRFit**, and more):
 
 👉 https://github.com/mskian/vibe-coded-apps  
 
-### 📦 Recent Work
+### 📦 Recent Work and projects
 
 - **Milescape | Create Your Cycling, Running and Walking Year in Review : <https://milescape.mskian.com/>**
 - A lightweight, privacy-first Android APK analyzer: **<https://mskian.github.io/sanapk/>**
@@ -61,7 +63,8 @@ Explore my complete collection of lightweight, ad-free Android apps (including *
 - A browser-only Tamil kavithai image studio derived from MooSay's TypeScript edition - **<https://mskian.github.io/kavithai-studio/>**
 - GotNtfy is a simple, private Android app for receiving push notifications from your own ntfy or Gotify server - **<https://github.com/mskian/gotntfy>**
 - A minimal, privacy-first Android app for triggering HTTPS GET webhook URLs with one tap - **<https://github.com/mskian/taptrigger>**
-- An offline, privacy-first Android notes and reminder companion built for the Google Fitbit Air - **<https://github.com/mskian/fitnotes>**  
+- An offline, privacy-first Android notes and reminder companion built for the Google Fitbit Air - **<https://github.com/mskian/fitnotes>**
+- **Folio**: Folio is a custom static site generator built with React, TypeScript, Vite and MDX. It combines build-time HTML generation with React hydration, lazy loading and optimized metadata delivery - **<https://github.com/mskian/folio>** 
 
 ---
 
