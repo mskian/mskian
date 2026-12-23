@@ -43,9 +43,9 @@ Web and Android Developer, Blogger, FOSS Enthusiast, Tamil Kavithai Writer, Runn
 [![Google Play](https://img.shields.io/badge/Google%20Play-M%20Santhoshkumar-414141?style=for-the-badge&logo=googleplay&logoColor=4285F4)](https://play.google.com/store/apps/developer?id=M+Santhoshkumar)
 
 - **StepsLife** — Offline-first daily step tracker powered by Health Connect with Material Expressive UI, hourly charts & encrypted local storage
-- **Kavithai Images** — Tamil Kavithai image collection with fast local caching and Material Expressive UI
-- 
-👉 View all Play Store releases: https://play.google.com/store/apps/developer?id=M+Santhoshkumar
+- **Kavithai Images** — Tamil Kavithai image collection with fast local caching and Material Expressive UI  
+  
+👉 View all Play Store releases: https://play.google.com/store/apps/developer?id=M+Santhoshkumar  
 
 ### 📦 Full App List (Open Source & APKs)
 
