@@ -64,7 +64,8 @@ Explore my complete collection of lightweight, ad-free Android apps (including *
 - GotNtfy is a simple, private Android app for receiving push notifications from your own ntfy or Gotify server - **<https://github.com/mskian/gotntfy>**
 - A minimal, privacy-first Android app for triggering HTTPS GET webhook URLs with one tap - **<https://github.com/mskian/taptrigger>**
 - An offline, privacy-first Android notes and reminder companion built for the Google Fitbit Air - **<https://github.com/mskian/fitnotes>**
-- **Folio**: Folio is a custom static site generator built with React, TypeScript, Vite and MDX. It combines build-time HTML generation with React hydration, lazy loading and optimized metadata delivery - **<https://github.com/mskian/folio>** 
+- **Folio**: Folio is a custom static site generator built with React, TypeScript, Vite and MDX. It combines build-time HTML generation with React hydration, lazy loading and optimized metadata delivery - **<https://github.com/mskian/folio>**
+- A private, self-hosted habit and goals tracker. **<https://github.com/mskian/habitvault>**  
 
 ---
 
